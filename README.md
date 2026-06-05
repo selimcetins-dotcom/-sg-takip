@@ -1,0 +1,2 @@
+# -sg-takip
+İsg takip
